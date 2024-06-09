@@ -15,7 +15,7 @@ This will reset that slot and enable active pairing. If you go to the bluetooth 
 ## Trouble Shooting Bluetooth
 Bluetooth sometimes acts wonky, there are a couple causes. 
 ### Restart It
-Sometimes the right half is just being silly. There is a little black switch you can press in that will reboot the keyboard, and this will often fix the issue. If you have a screen, you will know this is necessary because the bluetooth waves symbol will have turned into an X, which will then fix after reboot.
+Sometimes the right half is just being silly. There is a little black switch (behind the nice!nano, under the screen protector if you have one) you can press in that will reboot the keyboard, and this will often fix the issue. If you have a screen, you will know this is necessary because the bluetooth waves symbol will have turned into an X, which will then fix after reboot.
 
 ### Charge It
 Low battery in either keyboard half can cause bluetooth issues, which you can solve just by plugging in your keyboard. You can continue to use your keyboard while it is charging.
